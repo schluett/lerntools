@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:04.842
+A restaurant wants to plan how many guests it can serve in one evening.
+
+2
+00:00:06.342 --> 00:00:13.128
+To do this, it needs two groups of staff: cooks, who prepare the food, and service workers, who bring it to the guests.
+
+3
+00:00:13.928 --> 00:00:20.577
+If many cooks are working but only a few service workers, the finished plates pile up at the pass.
+
+4
+00:00:21.177 --> 00:00:25.011
+The food is ready, but it does not reach the guests quickly enough.
+
+5
+00:00:26.811 --> 00:00:33.277
+The other way round: with very few cooks and many service workers, the service workers wait at an empty pass.
+
+6
+00:00:33.877 --> 00:00:36.665
+Now the kitchen slows down the whole process.
+
+7
+00:00:38.465 --> 00:00:44.658
+With a well-matched team, the plates flow steadily from the kitchen via the pass to the guests.
+
+8
+00:00:45.458 --> 00:00:53.100
+Well-matched does not necessarily mean equal numbers: here, three people work in the kitchen and five in service.
+
+9
+00:00:54.100 --> 00:00:59.971
+So how many guests the restaurant can serve depends on both groups, and on how well they fit together.
+
+10
+00:01:01.771 --> 00:01:05.088
+In this video, we pursue three learning objectives.
+
+11
+00:01:05.538 --> 00:01:09.503
+First: explain what a function of several variables is.
+
+12
+00:01:09.903 --> 00:01:15.656
+Second: name the building blocks of the Cobb-Douglas function and interpret them in the restaurant example.
+
+13
+00:01:16.056 --> 00:01:20.258
+And third: evaluate the function and represent it graphically.
+
+14
+00:01:22.260 --> 00:01:25.300
+We describe the restaurant with three quantities.
+
+15
+00:01:25.900 --> 00:01:36.082
+r₁ is the number of cooks, r₂ the number of service workers, and y the guest capacity, that is, how many guests can be served.
+
+16
+00:01:37.682 --> 00:01:42.516
+So far, functions had only one input x and one output y.
+
+17
+00:01:43.116 --> 00:01:46.891
+Here there are two inputs, but still exactly one output.
+
+18
+00:01:47.491 --> 00:01:53.107
+Each combination of kitchen staff and service staff has exactly one guest capacity.
+
+19
+00:01:53.907 --> 00:01:58.276
+Such a function is called a function of several variables.
+
+20
+00:02:00.076 --> 00:02:03.862
+Relationships like this are common in business and economics.
+
+21
+00:02:04.362 --> 00:02:10.976
+In microeconomics, the output of a production process can depend on labour, capital and materials.
+
+22
+00:02:11.476 --> 00:02:18.649
+In marketing, the sales volume of a product can depend on its own price, on the competitors' price and on advertising spending.
+
+23
+00:02:19.149 --> 00:02:24.664
+And in logistics, the cost of a delivery can depend on its weight and on the distance.
+
+24
+00:02:26.464 --> 00:02:32.764
+Back to the restaurant: for the input quantities r₁ and r₂, all positive real numbers are allowed.
+
+25
+00:02:33.564 --> 00:02:48.765
+It makes sense that r₁ and r₂ need not be whole numbers, because staff can also work part-time. Two and a half cooks, for example, means two full-time positions and one half-time position.
+
+26
+00:02:50.970 --> 00:02:55.295
+To link the inputs and the guest capacity, we need a specific function.
+
+27
+00:02:55.795 --> 00:03:04.931
+For our restaurant, we assume that these relationships can be described by a Cobb-Douglas function. This function is well established in microeconomics.
+
+28
+00:03:05.931 --> 00:03:12.484
+The Cobb-Douglas function consists of three building blocks. We go through them one by one.
+
+29
+00:03:13.284 --> 00:03:20.643
+The exponents α₁ and α₂ determine how strongly the guest capacity responds to changes in the two inputs.
+
+30
+00:03:21.643 --> 00:03:31.857
+The coefficient A describes how efficiently the restaurant works overall, for example through good organisation or modern kitchen equipment. It is called the efficiency parameter.
+
+31
+00:03:32.857 --> 00:03:48.768
+All building blocks are multiplied together. If one of the two inputs is missing, that is, r₁ or r₂ is zero, then the whole product is zero: the guest capacity drops to zero. Without a kitchen or without service, the restaurant cannot serve any guests.
+
+32
+00:03:50.768 --> 00:04:00.398
+The restaurant has to find the right values of the three parameters A, α₁ and α₂ for itself. Data from evenings with different staffing can help with this.
+
+33
+00:04:00.998 --> 00:04:04.633
+This calibration process would require methods from statistics.
+
+34
+00:04:05.033 --> 00:04:09.517
+So we skip it here and use parameter values that have already been determined.
+
+35
+00:04:10.317 --> 00:04:18.032
+For our restaurant, A equals thirty, α₁ equals zero point four and α₂ equals zero point six.
+
+36
+00:04:18.832 --> 00:04:23.236
+Substituting these into the general form gives the function for this restaurant.
+
+37
+00:04:25.440 --> 00:04:31.157
+We can now evaluate the function, that is, substitute specific values for the numbers of staff.
+
+38
+00:04:31.657 --> 00:04:37.693
+What is the guest capacity of the restaurant with, for example, three cooks and eight service workers?
+
+39
+00:04:38.293 --> 00:04:43.947
+We substitute r₁ equals three and r₂ equals eight into the function.
+
+40
+00:04:44.547 --> 00:04:49.388
+We calculate the two powers with decimal exponents using a calculator.
+
+41
+00:04:49.888 --> 00:04:54.281
+Three to the power of zero point four is about one point five five.
+
+42
+00:04:54.781 --> 00:04:59.371
+Eight to the power of zero point six is about three point four eight.
+
+43
+00:04:59.971 --> 00:05:07.075
+We multiply both results by thirty. This gives a guest capacity of about one hundred and sixty-two point one.
+
+44
+00:05:08.075 --> 00:05:20.896
+The guest capacity is a forecast, similar to a long-term average over many evenings. On a particular evening, there may be more or fewer guests. That is why the guest capacity may also have decimal places.
+
+45
+00:05:23.100 --> 00:05:32.249
+To represent a function of two variables graphically, we need a completely different kind of graph than for functions of one variable, namely a 3D plot.
+
+46
+00:05:33.049 --> 00:05:37.531
+Two axes are needed to set the two variables r₁ and r₂.
+
+47
+00:05:38.031 --> 00:05:40.948
+The function value is plotted on the third axis.
+
+48
+00:05:41.748 --> 00:05:48.538
+So every combination of the two inputs is a point on the floor, for example three cooks and eight service workers.
+
+49
+00:05:49.138 --> 00:05:55.025
+Above it, we plot the guest capacity as a height, here about one hundred and sixty-two point one.
+
+50
+00:05:56.025 --> 00:06:00.912
+If we do this for many more combinations, a picture of the function gradually emerges.
+
+51
+00:06:01.512 --> 00:06:07.403
+All combinations together form a surface in space. This surface is the graph of the function.
+
+52
+00:06:09.403 --> 00:06:15.622
+At the edges we see it again: if one of the two staff numbers is zero, the surface lies on the floor.
+
+53
+00:06:18.020 --> 00:06:21.555
+So what exactly does the function tell us about the restaurant?
+
+54
+00:06:22.155 --> 00:06:30.203
+How does the guest capacity change if, for example, with eight service workers, we try out different numbers of cooks?
+
+55
+00:06:30.703 --> 00:06:35.604
+The table shows the guest capacity for one to six people in the kitchen.
+
+56
+00:06:36.204 --> 00:06:40.051
+With every additional cook, the guest capacity increases.
+
+57
+00:06:40.551 --> 00:06:49.425
+But the increase gets smaller: the second person in the kitchen raises the capacity by about thirty-three guests, the sixth by only fifteen.
+
+58
+00:06:50.225 --> 00:06:56.769
+As the kitchen grows, the service increasingly becomes the bottleneck, as in the first scene at the beginning.
+
+59
+00:06:57.769 --> 00:07:06.651
+The same holds the other way round: we can keep the number of cooks fixed, for example at three, and vary the number of service workers.
+
+60
+00:07:07.251 --> 00:07:14.107
+We see that the guest capacity increases with every additional service worker, but the increase gets smaller.
+
+61
+00:07:16.510 --> 00:07:23.009
+To sum up: a function of several variables assigns exactly one output to every combination of inputs.
+
+62
+00:07:23.509 --> 00:07:30.847
+In the restaurant, the inputs are the number of cooks and the number of service workers, and the output is the guest capacity.
+
+63
+00:07:31.647 --> 00:07:43.139
+The Cobb-Douglas function multiplies the inputs, each with its own exponent, and has an efficiency parameter A as its coefficient. Its graph is a surface in space.

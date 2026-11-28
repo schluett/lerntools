@@ -1,0 +1,253 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:05.686
+Ein Restaurant möchte planen, wie viele Gäste es an einem Abend bewirten kann.
+
+2
+00:00:07.186 --> 00:00:17.077
+Dafür braucht es zwei Gruppen von Beschäftigten: Köchinnen und Köche, die das Essen zubereiten, und Servicekräfte, die es an die Gäste bringen.
+
+3
+00:00:17.877 --> 00:00:24.842
+Arbeiten viele Köchinnen und Köche, aber nur wenige Servicekräfte, stapeln sich die fertigen Teller an der Durchreiche.
+
+4
+00:00:25.442 --> 00:00:29.457
+Das Essen ist da, kommt aber nicht schnell genug zu den Gästen.
+
+5
+00:00:31.257 --> 00:00:39.882
+Umgekehrt: Bei sehr wenigen Köchinnen und Köchen und vielen Servicekräften warten die Servicekräfte an der leeren Durchreiche.
+
+6
+00:00:40.482 --> 00:00:43.791
+Jetzt bremst die Küche den ganzen Ablauf.
+
+7
+00:00:45.591 --> 00:00:53.231
+Bei einer passenden Besetzung fließen die Teller gleichmäßig von der Küche über die Durchreiche zu den Gästen.
+
+8
+00:00:54.031 --> 00:01:01.433
+Passend heißt dabei nicht unbedingt gleich viele: Hier arbeiten drei Personen in der Küche und fünf im Service.
+
+9
+00:01:02.433 --> 00:01:10.482
+Wie viele Gäste das Restaurant bewirten kann, hängt also von beiden Gruppen ab, und davon, wie gut sie zusammenpassen.
+
+10
+00:01:12.282 --> 00:01:15.458
+In diesem Video verfolgen wir drei Lernziele.
+
+11
+00:01:15.908 --> 00:01:20.114
+Erstens: erklären, was eine Funktion in mehreren Veränderlichen ist.
+
+12
+00:01:20.514 --> 00:01:26.643
+Zweitens: die Bausteine der Cobb-Douglas-Funktion benennen und im Restaurantbeispiel deuten.
+
+13
+00:01:27.043 --> 00:01:32.176
+Und drittens: die Funktion auswerten und graphisch darstellen.
+
+14
+00:01:34.180 --> 00:01:37.502
+Wir beschreiben das Restaurant mit drei Größen.
+
+15
+00:01:38.102 --> 00:01:50.739
+r₁ ist die Zahl der Köchinnen und Köche, r₂ die Zahl der Servicekräfte, und y die Gästekapazität, also wie viele Gäste bewirtet werden können.
+
+16
+00:01:52.339 --> 00:01:57.198
+Bisher hatten Funktionen nur einen Input x und einen Output y.
+
+17
+00:01:57.798 --> 00:02:02.515
+Hier gibt es zwei Inputs, aber weiterhin genau einen Output.
+
+18
+00:02:03.115 --> 00:02:09.205
+Zu jeder Kombination aus Küchen- und Servicepersonal gehört genau eine Gästekapazität.
+
+19
+00:02:10.005 --> 00:02:14.055
+Eine solche Funktion heißt Funktion in mehreren Veränderlichen.
+
+20
+00:02:15.855 --> 00:02:19.267
+Solche Zusammenhänge sind in der Wirtschaft häufig.
+
+21
+00:02:19.767 --> 00:02:26.314
+In der Mikroökonomie kann der Output einer Produktion von Arbeit, Kapital und Material abhängen.
+
+22
+00:02:26.814 --> 00:02:35.417
+Im Marketing kann die Absatzmenge eines Produkts vom eigenen Preis, vom Preis der Konkurrenz und von den Werbeausgaben abhängen.
+
+23
+00:02:35.917 --> 00:02:41.914
+Und in der Logistik können die Kosten einer Lieferung vom Gewicht und von der Entfernung abhängen.
+
+24
+00:02:43.714 --> 00:02:51.368
+Zurück zum Restaurant: Als Inputmengen r₁ und r₂ sind alle positiven reellen Zahlen zulässig.
+
+25
+00:02:52.168 --> 00:03:08.954
+Es ist plausibel, dass r₁ und r₂ keine ganzen Zahlen sein müssen, denn Mitarbeitende können auch in Teilzeit beschäftigt werden. Zweieinhalb Köchinnen und Köche bedeuten zum Beispiel zwei volle Stellen und eine halbe Stelle.
+
+26
+00:03:11.150 --> 00:03:17.306
+Für den Zusammenhang zwischen den Inputs und der Gästekapazität brauchen wir eine konkrete Funktion.
+
+27
+00:03:17.806 --> 00:03:29.973
+Für unser Restaurant nehmen wir an, dass die Wirkungszusammenhänge durch eine Cobb-Douglas-Funktion beschrieben werden können. Diese Funktion ist in der Mikroökonomie sehr etabliert.
+
+28
+00:03:30.973 --> 00:03:36.519
+Die Cobb-Douglas-Funktion besteht aus drei Bausteinen. Wir gehen sie nacheinander durch.
+
+29
+00:03:37.318 --> 00:03:45.325
+Die Exponenten α₁ und α₂ bestimmen, wie stark die Gästekapazität auf Veränderungen der beiden Inputs reagiert.
+
+30
+00:03:46.325 --> 00:03:57.827
+Der Vorfaktor A beschreibt, wie effizient das Restaurant insgesamt arbeitet, zum Beispiel durch gute Organisation oder moderne Küchentechnik. Er heißt Effizienzparameter.
+
+31
+00:03:58.827 --> 00:04:18.083
+Alle Bausteine sind miteinander multipliziert. Fehlt einer der beiden Inputs, ist also r₁ oder r₂ gleich null, dann ist das ganze Produkt null: Die Gästekapazität fällt auf null. Ohne Küche oder ohne Service kann das Restaurant keine Gäste bewirten.
+
+32
+00:04:20.083 --> 00:04:32.976
+Das Restaurant muss für sich die richtigen Werte für die drei Parameter A, α₁ und α₂ herausfinden. Dazu können Daten von Abenden mit unterschiedlicher Besetzung weiterhelfen.
+
+33
+00:04:33.576 --> 00:04:38.317
+Für den Kalibrierungsprozess bräuchten wir Methoden aus der Statistik.
+
+34
+00:04:38.717 --> 00:04:43.863
+Daher überspringen wir ihn hier und nehmen für die Parameter bereits ermittelte Werte an.
+
+35
+00:04:44.663 --> 00:04:54.849
+Für unser Restaurant ergibt sich für A dreißig, für α₁ null Komma vier und für α₂ null Komma sechs.
+
+36
+00:04:55.649 --> 00:05:00.617
+Eingesetzt in die allgemeine Form ergibt sich die Funktion für dieses Restaurant.
+
+37
+00:05:02.820 --> 00:05:09.612
+Wir können nun die Funktion auswerten, also bestimmte Werte für die Anzahl der Mitarbeitenden einsetzen.
+
+38
+00:05:10.112 --> 00:05:17.113
+Welche Gästekapazität hat das Restaurant beispielsweise mit drei Köchinnen und Köchen und acht Servicekräften?
+
+39
+00:05:17.713 --> 00:05:24.246
+Wir setzen r₁ gleich drei und r₂ gleich acht in die Funktion ein.
+
+40
+00:05:24.846 --> 00:05:31.150
+Die beiden Potenzen mit Kommazahlen im Exponenten berechnen wir mit dem Taschenrechner.
+
+41
+00:05:31.650 --> 00:05:36.168
+Drei hoch null Komma vier ist etwa eins Komma fünf fünf.
+
+42
+00:05:36.668 --> 00:05:41.426
+Acht hoch null Komma sechs ist etwa drei Komma vier acht.
+
+43
+00:05:42.025 --> 00:05:51.149
+Beide Ergebnisse multiplizieren wir mit dreißig. Es ergibt sich eine Gästekapazität von etwa einhundertzweiundsechzig Komma eins.
+
+44
+00:05:52.149 --> 00:06:09.102
+Die Gästekapazität ist eine Prognose, ähnlich wie ein langfristiger Mittelwert über viele Abende. An einem konkreten Abend können es mehr oder weniger Gäste sein. Deshalb darf die Gästekapazität auch Nachkommastellen haben.
+
+45
+00:06:11.300 --> 00:06:22.098
+Für die graphische Darstellung einer Funktion in zwei Veränderlichen benötigen wir ein ganz anderes Schaubild als bei Funktionen in einer Variablen, und zwar einen 3D-Plot.
+
+46
+00:06:22.898 --> 00:06:29.799
+Zwei Achsen werden benötigt, um die beiden Variablen r₁ und r₂ einzustellen.
+
+47
+00:06:30.299 --> 00:06:34.316
+Auf der dritten Achse wird der Funktionswert abgetragen.
+
+48
+00:06:35.117 --> 00:06:43.116
+Jede Kombination der beiden Inputs ist also ein Punkt am Boden, zum Beispiel drei Köchinnen und Köche und acht Servicekräfte.
+
+49
+00:06:43.716 --> 00:06:51.195
+Darüber tragen wir die Gästekapazität als Höhe ab, hier also etwa einhundertzweiundsechzig Komma eins.
+
+50
+00:06:52.195 --> 00:06:58.543
+Machen wir das für viele weitere Kombinationen, entsteht nach und nach ein Bild der Funktion.
+
+51
+00:06:59.143 --> 00:07:05.029
+Für alle Kombinationen zusammen ergibt sich eine Fläche im Raum. Sie ist der Graph der Funktion.
+
+52
+00:07:07.029 --> 00:07:13.662
+Am Rand sehen wir wieder: Ist eine der beiden Personalzahlen null, liegt die Fläche auf dem Boden.
+
+53
+00:07:16.070 --> 00:07:20.187
+Was sagt die Funktion nun konkret über das Restaurant aus?
+
+54
+00:07:20.787 --> 00:07:30.425
+Wie ändert sich die Gästekapazität, wenn wir zum Beispiel bei acht Servicekräften unterschiedliche Zahlen für Köchinnen und Köche ausprobieren?
+
+55
+00:07:30.925 --> 00:07:35.749
+Die Tabelle zeigt die Gästekapazität für eine bis sechs Personen in der Küche.
+
+56
+00:07:36.349 --> 00:07:42.068
+Mit jeder weiteren Köchin oder jedem weiteren Koch steigt die Gästekapazität.
+
+57
+00:07:42.568 --> 00:07:51.808
+Der Zuwachs wird aber kleiner: Die zweite Person in der Küche erhöht die Kapazität um rund dreiunddreißig Gäste, die sechste nur noch um fünfzehn.
+
+58
+00:07:52.608 --> 00:07:59.509
+Wenn die Küche wächst, wird zunehmend der Service zum Engpass, wie in der ersten Szene am Anfang.
+
+59
+00:08:00.509 --> 00:08:10.754
+Umgekehrt gilt dasselbe: Wir können die Zahl der Köchinnen und Köche festhalten, zum Beispiel auf drei, und die Zahl der Servicekräfte variieren.
+
+60
+00:08:11.354 --> 00:08:18.739
+Wir sehen, dass die Gästekapazität mit jeder weiteren Servicekraft zunimmt, aber der Zuwachs kleiner wird.
+
+61
+00:08:21.140 --> 00:08:30.278
+Fassen wir zusammen: Eine Funktion in mehreren Veränderlichen ordnet jeder Kombination von Inputs genau einen Output zu.
+
+62
+00:08:30.778 --> 00:08:40.524
+Im Restaurant sind die Inputs die Zahl der Köchinnen und Köche und die Zahl der Servicekräfte, und der Output ist die Gästekapazität.
+
+63
+00:08:41.324 --> 00:08:54.066
+Die Cobb-Douglas-Funktion multipliziert die Inputs, jeweils mit einem eigenen Exponenten, und hat einen Effizienzparameter A als Vorfaktor. Ihr Graph ist eine Fläche im Raum.

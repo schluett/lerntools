@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:08.018
+In this video, we determine a so-called isoquant for a function of two variables. A related term is contour line.
+
+2
+00:00:09.518 --> 00:00:13.383
+First, a short review of the restaurant from the previous video.
+
+3
+00:00:13.883 --> 00:00:20.373
+We described its guest capacity with a Cobb-Douglas function and represented it as a surface in space.
+
+4
+00:00:21.173 --> 00:00:26.658
+Here, r₁ is the number of cooks and r₂ is the number of service workers.
+
+5
+00:00:27.258 --> 00:00:33.925
+The function value is the guest capacity, that is, how many guests the restaurant can serve in one evening.
+
+6
+00:00:35.925 --> 00:00:39.098
+In this video, we pursue three learning objectives.
+
+7
+00:00:39.548 --> 00:00:44.994
+First: explain what an isoquant is and how it relates to contour lines on maps.
+
+8
+00:00:45.394 --> 00:00:49.231
+Second: determine an isoquant by calculation.
+
+9
+00:00:49.631 --> 00:00:55.646
+And third: evaluate the isoquant for individual values and interpret it in the restaurant example.
+
+10
+00:00:57.650 --> 00:01:05.067
+Sometimes we would rather not show a function of two variables in three dimensions, and we look for a representation in the plane.
+
+11
+00:01:05.867 --> 00:01:09.900
+One option is based on a principle we know from maps that show mountains.
+
+12
+00:01:10.500 --> 00:01:13.758
+Here we see a mountain landscape as an example.
+
+13
+00:01:14.258 --> 00:01:19.344
+It extends from a height of below one hundred metres up to almost nine hundred metres.
+
+14
+00:01:20.344 --> 00:01:25.520
+Now we mark the points that lie at the same height, in steps of one hundred metres.
+
+15
+00:01:26.120 --> 00:01:31.404
+Points at the same height are joined by lines. These lines are called contour lines.
+
+16
+00:01:33.204 --> 00:01:38.527
+Now we change the viewing angle and look straight down on the mountains from above.
+
+17
+00:01:39.127 --> 00:01:46.520
+This creates a map. The step from the 3D view to the map is essentially a change of perspective.
+
+18
+00:01:47.520 --> 00:01:51.756
+On the map, the contour lines are usually labelled with their height above sea level.
+
+19
+00:01:54.160 --> 00:01:59.142
+To use this principle for functions of two variables, we choose a specific function value.
+
+20
+00:01:59.742 --> 00:02:02.493
+For this value, we determine the contour line.
+
+21
+00:02:02.993 --> 00:02:11.780
+For functions in general, this is also called an isoline or a level curve, because the function value stays at one and the same level along it.
+
+22
+00:02:12.580 --> 00:02:20.930
+For production functions like the one for our restaurant, the contour line is called an isoquant. The word means something like equal quantity.
+
+23
+00:02:21.930 --> 00:02:28.028
+For example, the restaurant could set the function value, its guest capacity, at one hundred and twenty.
+
+24
+00:02:28.628 --> 00:02:34.731
+We are then looking for combinations of cooks and service workers that can serve one hundred and twenty guests.
+
+25
+00:02:35.531 --> 00:02:44.114
+In the 3D plot, we find the isoquant by marking the combinations of r₁ and r₂ for which the function value is one hundred and twenty.
+
+26
+00:02:44.714 --> 00:02:47.964
+As we can see, these combinations lie on a curve.
+
+27
+00:02:49.764 --> 00:02:56.681
+This curve becomes particularly clear when we change the perspective and look down on the surface from above.
+
+28
+00:02:57.281 --> 00:03:01.364
+This is the isoquant for a guest capacity of one hundred and twenty.
+
+29
+00:03:03.164 --> 00:03:06.819
+We can regard this curve as a function of just one variable.
+
+30
+00:03:07.419 --> 00:03:15.564
+For a given number of cooks, that is r₁, the curve shows how many service workers are needed, that is r₂.
+
+31
+00:03:16.164 --> 00:03:19.592
+With these staff, the restaurant can serve one hundred and twenty guests.
+
+32
+00:03:21.990 --> 00:03:25.040
+How can we determine this isoquant by calculation?
+
+33
+00:03:25.640 --> 00:03:32.374
+To do this, we start from the restaurant's Cobb-Douglas function and set the guest capacity to one hundred and twenty.
+
+34
+00:03:33.174 --> 00:03:36.925
+The goal is to determine r₂ as a function of r₁.
+
+35
+00:03:37.425 --> 00:03:42.741
+To do this, we rearrange the equation step by step and solve it for r₂.
+
+36
+00:03:43.741 --> 00:03:46.774
+In the first step, we divide both sides by thirty.
+
+37
+00:03:47.574 --> 00:03:52.464
+On the right, one hundred and twenty divided by thirty gives exactly four.
+
+38
+00:03:53.464 --> 00:03:59.188
+In the second step, we divide both sides by r₁ to the power of zero point four.
+
+39
+00:03:59.988 --> 00:04:03.836
+Then only the power of r₂ remains on the left.
+
+40
+00:04:04.836 --> 00:04:13.298
+The exponent of r₂ is still zero point six. To remove it, we raise both sides to the power of the reciprocal of this exponent.
+
+41
+00:04:14.098 --> 00:04:18.862
+By the rule for a power of a power, the exponents are multiplied.
+
+42
+00:04:19.662 --> 00:04:27.852
+The side calculation shows that the double power cancels out when the outer exponent is exactly the reciprocal of the inner one.
+
+43
+00:04:29.852 --> 00:04:36.065
+Now we simplify the right-hand side. One divided by zero point six is five thirds.
+
+44
+00:04:36.965 --> 00:04:42.317
+A fraction is raised to a power by raising the numerator and the denominator to that power.
+
+45
+00:04:43.217 --> 00:04:49.299
+In the numerator, a calculator gives four to the power of five thirds as about ten point zero seven nine.
+
+46
+00:04:50.199 --> 00:04:57.102
+In the denominator, we multiply the exponents again: zero point four times five thirds gives two thirds.
+
+47
+00:04:58.102 --> 00:05:03.886
+So we have found the isoquant for a guest capacity of one hundred and twenty as a function of r₁.
+
+48
+00:05:06.290 --> 00:05:10.376
+Now we evaluate the isoquant for three staffing scenarios.
+
+49
+00:05:11.176 --> 00:05:15.090
+With two cooks, we substitute r₁ equals two.
+
+50
+00:05:15.590 --> 00:05:24.828
+Two to the power of two thirds is about one point five nine. Ten point zero seven nine divided by this value gives about six point three five.
+
+51
+00:05:25.328 --> 00:05:38.063
+This value of the isoquant tells us: to reach a capacity of one hundred and twenty guests with two people in the kitchen, the restaurant also needs six point three five full-time equivalents in service.
+
+52
+00:05:39.063 --> 00:05:44.403
+With four cooks, four to the power of two thirds is about two point five two.
+
+53
+00:05:44.903 --> 00:05:47.258
+This gives four service workers.
+
+54
+00:05:47.858 --> 00:05:52.354
+With eight cooks, eight to the power of two thirds is exactly four.
+
+55
+00:05:52.854 --> 00:05:56.491
+Then about two point five two service workers are enough.
+
+56
+00:05:58.491 --> 00:06:03.292
+All three scenarios allow the restaurant to serve one hundred and twenty guests.
+
+57
+00:06:03.892 --> 00:06:09.415
+If we compare them, we see that the more cooks are employed, the fewer service workers are needed.
+
+58
+00:06:10.215 --> 00:06:17.864
+If only a few people work in the kitchen at first, one additional cook can still reduce the number of service workers needed considerably.
+
+59
+00:06:18.664 --> 00:06:26.204
+If, on the other hand, many cooks are already employed, one more cook reduces the need for service workers only slightly.
+
+60
+00:06:28.610 --> 00:06:34.270
+To sum up: an isoquant connects all combinations of the inputs that give the same function value.
+
+61
+00:06:35.070 --> 00:06:41.558
+It corresponds to a contour line on a map. We see it when we look down on the 3D plot from above.
+
+62
+00:06:42.358 --> 00:06:52.137
+To calculate it, we set the function equal to the desired value and solve for r₂. This turns the isoquant into a function of one variable.

@@ -1,0 +1,249 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:09.574
+In diesem Video bestimmen wir für eine Funktion in zwei Veränderlichen eine sogenannte Isoquante. Ein verwandter Begriff ist Höhenlinie.
+
+2
+00:00:11.074 --> 00:00:15.506
+Zunächst ein kurzer Rückblick auf das Restaurant aus dem letzten Video.
+
+3
+00:00:16.006 --> 00:00:23.482
+Seine Gästekapazität haben wir mit einer Cobb-Douglas-Funktion beschrieben und als Fläche im Raum dargestellt.
+
+4
+00:00:24.282 --> 00:00:30.955
+Dabei ist r₁ die Zahl der Köchinnen und Köche und r₂ die Zahl der Servicekräfte.
+
+5
+00:00:31.555 --> 00:00:37.965
+Der Funktionswert ist die Gästekapazität, also wie viele Gäste das Restaurant an einem Abend bewirten kann.
+
+6
+00:00:39.965 --> 00:00:43.166
+In diesem Video verfolgen wir drei Lernziele.
+
+7
+00:00:43.616 --> 00:00:49.806
+Erstens: erklären, was eine Isoquante ist und wie sie mit Höhenlinien auf Landkarten zusammenhängt.
+
+8
+00:00:50.206 --> 00:00:53.476
+Zweitens: eine Isoquante rechnerisch bestimmen.
+
+9
+00:00:53.876 --> 00:00:59.710
+Und drittens: die Isoquante für einzelne Werte auswerten und im Restaurantbeispiel deuten.
+
+10
+00:01:01.720 --> 00:01:10.203
+Manchmal möchte man vermeiden, eine Funktion in zwei Veränderlichen dreidimensional darzustellen, und sucht eine Darstellung in der Ebene.
+
+11
+00:01:11.004 --> 00:01:18.004
+Eine Möglichkeit beruht auf einem Prinzip, das wir von Landkarten kennen, auf denen Gebirge dargestellt werden.
+
+12
+00:01:18.604 --> 00:01:22.431
+Hier sehen wir als Beispiel eine Gebirgslandschaft.
+
+13
+00:01:22.931 --> 00:01:29.470
+Sie erstreckt sich über eine Höhe von unter einhundert Metern bis auf fast neunhundert Meter.
+
+14
+00:01:30.470 --> 00:01:37.154
+Nun markieren wir die Punkte, die auf derselben Höhe liegen, und zwar in Schritten von einhundert Metern.
+
+15
+00:01:37.754 --> 00:01:44.305
+Punkte auf derselben Höhe werden durch Linien verbunden. Diese Linien heißen Höhenlinien.
+
+16
+00:01:46.105 --> 00:01:51.558
+Jetzt ändern wir den Blickwinkel und schauen senkrecht von oben auf das Gebirge.
+
+17
+00:01:52.158 --> 00:01:59.466
+So entsteht eine Landkarte. Der Übergang von der 3D-Ansicht zur Landkarte ist im Wesentlichen ein Perspektivwechsel.
+
+18
+00:02:00.466 --> 00:02:06.860
+Auf der Landkarte werden die Höhenlinien üblicherweise mit ihrer Höhe über dem Meeresspiegel beschriftet.
+
+19
+00:02:09.260 --> 00:02:16.208
+Um dieses Prinzip für Funktionen in zwei Veränderlichen zu nutzen, wählen wir einen bestimmten Funktionswert aus.
+
+20
+00:02:16.808 --> 00:02:20.157
+Für diesen Wert bestimmen wir die Höhenlinie.
+
+21
+00:02:20.657 --> 00:02:30.277
+Allgemein spricht man bei Funktionen auch von einer Isolinie oder Niveaulinie, da der Funktionswert hier ein bestimmtes, gleiches Niveau hält.
+
+22
+00:02:31.078 --> 00:02:39.967
+Bei Produktionsfunktionen wie im Restaurant heißt die Höhenlinie Isoquante. Das Wort bedeutet so viel wie gleiche Menge.
+
+23
+00:02:40.967 --> 00:02:48.049
+Beispielsweise könnte das Restaurant als Funktionswert seine Gästekapazität auf einhundertzwanzig festlegen.
+
+24
+00:02:48.649 --> 00:02:57.125
+Gesucht sind dann Kombinationen aus Köchinnen und Köchen und Servicekräften, mit denen einhundertzwanzig Gäste bewirtet werden können.
+
+25
+00:02:57.925 --> 00:03:08.726
+Im 3D-Plot finden wir die Isoquante, indem wir die Kombinationen von r₁ und r₂ markieren, für die der Funktionswert bei einhundertzwanzig liegt.
+
+26
+00:03:09.326 --> 00:03:13.402
+Offenbar liegen diese Kombinationen auf einer Kurve.
+
+27
+00:03:15.202 --> 00:03:22.949
+Besonders gut erkennbar wird diese Kurve, wenn wir den Perspektivwechsel vornehmen und von oben auf die Fläche schauen.
+
+28
+00:03:23.549 --> 00:03:27.925
+Das ist die Isoquante zur Gästekapazität einhundertzwanzig.
+
+29
+00:03:29.725 --> 00:03:35.015
+Diese Kurve können wir als Funktion in nur einer Variablen auffassen.
+
+30
+00:03:35.615 --> 00:03:45.965
+Für eine bestimmte Anzahl von Köchinnen und Köchen, also r₁, gibt die Kurve den Bedarf an Servicekräften an, also r₂.
+
+31
+00:03:46.565 --> 00:03:51.805
+Mit diesen Mitarbeitenden kann das Restaurant einhundertzwanzig Gäste bewirten.
+
+32
+00:03:54.210 --> 00:03:58.068
+Wie können wir diese Isoquante rechnerisch ermitteln?
+
+33
+00:03:58.668 --> 00:04:06.985
+Dazu gehen wir von der Cobb-Douglas-Funktion des Restaurants aus und setzen die Gästekapazität auf einhundertzwanzig.
+
+34
+00:04:07.785 --> 00:04:11.828
+Ziel ist es, r₂ in Abhängigkeit von r₁ zu ermitteln.
+
+35
+00:04:12.328 --> 00:04:17.970
+Dazu lösen wir die Gleichung mit Äquivalenzumformungen nach r₂ auf.
+
+36
+00:04:18.970 --> 00:04:23.198
+Im ersten Schritt teilen wir beide Seiten durch dreißig.
+
+37
+00:04:23.998 --> 00:04:28.278
+Rechts ergibt einhundertzwanzig geteilt durch dreißig genau vier.
+
+38
+00:04:29.278 --> 00:04:34.351
+Im zweiten Schritt teilen wir beide Seiten durch r₁ hoch null Komma vier.
+
+39
+00:04:35.151 --> 00:04:39.165
+Dann steht links nur noch die Potenz mit r₂.
+
+40
+00:04:40.165 --> 00:04:50.082
+Bei r₂ steht noch der Exponent null Komma sechs. Um ihn zu beseitigen, potenzieren wir beide Seiten mit dem Kehrwert des Exponenten.
+
+41
+00:04:50.882 --> 00:04:56.286
+Nach der Regel für Potenzen von Potenzen werden die Exponenten multipliziert.
+
+42
+00:04:57.086 --> 00:05:06.097
+Die Nebenrechnung zeigt, dass sich die doppelte Potenz aufhebt, wenn der äußere Exponent gerade der Kehrwert des inneren ist.
+
+43
+00:05:08.097 --> 00:05:13.924
+Nun vereinfachen wir die rechte Seite. Eins durch null Komma sechs ist fünf Drittel.
+
+44
+00:05:14.824 --> 00:05:20.032
+Ein Bruch wird potenziert, indem man Zähler und Nenner jeweils potenziert.
+
+45
+00:05:20.932 --> 00:05:28.750
+Im Zähler ergibt vier hoch fünf Drittel mit dem Taschenrechner etwa zehn Komma null sieben neun.
+
+46
+00:05:29.650 --> 00:05:36.340
+Im Nenner multiplizieren wir wieder die Exponenten: Null Komma vier mal fünf Drittel ergibt zwei Drittel.
+
+47
+00:05:37.340 --> 00:05:44.899
+Damit haben wir die Isoquante zur Gästekapazität einhundertzwanzig als Funktion von r₁ gefunden.
+
+48
+00:05:47.300 --> 00:05:51.442
+Nun werten wir die Isoquante für drei Konstellationen aus.
+
+49
+00:05:52.242 --> 00:05:57.715
+Bei zwei Köchinnen und Köchen setzen wir r₁ gleich zwei ein.
+
+50
+00:05:58.215 --> 00:06:08.245
+Zwei hoch zwei Drittel ist etwa eins Komma fünf neun. Zehn Komma null sieben neun geteilt durch diesen Wert ergibt etwa sechs Komma drei fünf.
+
+51
+00:06:08.745 --> 00:06:23.164
+Dieser Wert der Isoquante sagt uns: Um die Kapazität von einhundertzwanzig Gästen zu erreichen, braucht das Restaurant bei zwei Beschäftigten in der Küche noch sechs Komma drei fünf Mitarbeitendenkapazitäten im Service.
+
+52
+00:06:24.164 --> 00:06:31.671
+Bei vier Köchinnen und Köchen ist vier hoch zwei Drittel etwa zwei Komma fünf zwei.
+
+53
+00:06:32.171 --> 00:06:34.627
+Es ergeben sich vier Servicekräfte.
+
+54
+00:06:35.227 --> 00:06:39.878
+Bei acht Köchinnen und Köchen ist acht hoch zwei Drittel genau vier.
+
+55
+00:06:40.378 --> 00:06:45.038
+Dann genügen etwa zwei Komma fünf zwei Servicekräfte.
+
+56
+00:06:47.038 --> 00:06:52.605
+Alle drei Konstellationen ermöglichen die Bewirtung von einhundertzwanzig Gästen.
+
+57
+00:06:53.205 --> 00:07:02.205
+Vergleichen wir sie miteinander, erkennen wir: Je mehr Köchinnen und Köche beschäftigt werden, desto weniger Servicekräfte werden benötigt.
+
+58
+00:07:03.005 --> 00:07:13.547
+Sind zunächst nur wenige Personen in der Küche beschäftigt, kann eine zusätzliche Küchenkraft die benötigte Anzahl an Servicekräften noch deutlich reduzieren.
+
+59
+00:07:14.347 --> 00:07:24.563
+Sind dagegen bereits viele Köchinnen und Köche beschäftigt, lässt sich der Bedarf an Servicekräften durch eine weitere Küchenkraft nur noch geringfügig verringern.
+
+60
+00:07:26.970 --> 00:07:34.557
+Fassen wir zusammen: Eine Isoquante verbindet alle Kombinationen der Inputs, die denselben Funktionswert liefern.
+
+61
+00:07:35.357 --> 00:07:42.831
+Sie entspricht einer Höhenlinie auf einer Landkarte. Wir sehen sie, wenn wir von oben auf den 3D-Plot schauen.
+
+62
+00:07:43.631 --> 00:07:53.504
+Rechnerisch setzen wir die Funktion gleich dem gewünschten Wert und lösen nach r₂ auf. So wird die Isoquante zu einer Funktion in einer Variablen.
