@@ -1,0 +1,492 @@
+:root {
+  --bg: #f6f6f6;
+  --surface: #ffffff;
+  --text: #222222;
+  --muted: #666666;
+  --line: #d9d9d9;
+  --primary: #245a78;
+  --primary-dark: #183e54;
+  --accent: #3f7b98;
+  --radius-lg: 12px;
+  --radius-md: 10px;
+  --radius-sm: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-header-inner {
+  width: min(980px, calc(100% - 32px));
+  min-height: 64px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.site-title {
+  color: var(--primary);
+  font-size: 1.08rem;
+  font-weight: 700;
+}
+
+.back-link {
+  color: var(--primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.back-link:hover,
+.back-link:focus-visible,
+.site-title:hover,
+.site-title:focus-visible {
+  text-decoration: underline;
+}
+
+.home-shell,
+.module-shell {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 42px 0 54px;
+}
+
+.home-shell > h1,
+.module-heading h1 {
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+
+.nav-section {
+  margin-top: 38px;
+}
+
+.nav-section h2 {
+  margin: 0 0 14px;
+  font-size: 1.18rem;
+  color: var(--text);
+}
+
+.nav-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.nav-card {
+  min-height: 74px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.nav-card:hover,
+.nav-card:focus-visible {
+  border-color: var(--primary);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  outline: none;
+}
+
+.nav-arrow {
+  color: var(--primary);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.site-footer {
+  width: min(980px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 20px 0 28px;
+  color: var(--muted);
+  border-top: 1px solid var(--line);
+  font-size: 0.86rem;
+}
+
+.module-shell {
+  padding-top: 34px;
+}
+
+.module-heading {
+  margin: 0 0 18px;
+}
+
+.module-category {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--muted);
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.lab-card {
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: #ffffff;
+}
+
+.control-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 16px 0 12px;
+}
+
+button {
+  min-width: 124px;
+  padding: 10px 15px;
+  border: 1px solid var(--primary);
+  border-radius: 7px;
+  background: var(--primary);
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+button:hover:not(:disabled),
+button:focus-visible:not(:disabled) {
+  background: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+button:first-child {
+  background: #ffffff;
+  color: var(--primary);
+}
+
+button:first-child:hover:not(:disabled),
+button:first-child:focus-visible:not(:disabled) {
+  background: #f2f6f8;
+  color: var(--primary-dark);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+.info-panel {
+  padding: 13px 14px;
+  background: #fafafa;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.info-panel strong {
+  font-weight: 700;
+}
+
+@media (max-width: 700px) {
+  .site-header-inner,
+  .home-shell,
+  .module-shell,
+  .site-footer {
+    width: min(100% - 22px, 980px);
+  }
+
+  .home-shell,
+  .module-shell {
+    padding-top: 28px;
+  }
+
+  .nav-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lab-card {
+    padding: 10px;
+  }
+}
+
+@media (max-width: 560px) {
+  .control-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  button {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   Visualisierung Ableitungen (Präfix dv-)
+   Basis oben aus Quiz 03 (Ableitungen). Farben wie interaktiv_mathe/erste-ableitung:
+   Figur/Steigungsrichtung violett #6d4bd8, Tangente rot #c84747, Schatten orange #C4772B.
+   -------------------------------------------------------------------------- */
+
+:root {
+  --dv-figure: #6d4bd8;
+  --dv-shadow: #c4772b;
+  --dv-ink: #20242a;
+  --dv-soft: #f3f6fa;
+  --dv-shadow-bg: #fdf4ea;
+}
+
+.dv-tool { color: var(--text); }
+
+.dv-tool button {
+  width: auto;
+  min-width: 0;
+  padding: 8px 13px;
+  border: 1px solid var(--primary);
+  border-radius: 7px;
+  background: #ffffff;
+  color: var(--primary);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 650;
+}
+
+.dv-tool button:hover:not(:disabled),
+.dv-tool button:focus-visible:not(:disabled) {
+  background: #f2f6f8;
+  color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  outline: none;
+}
+
+.dv-tool button:focus-visible { box-shadow: 0 0 0 3px rgba(36, 90, 120, 0.25); }
+.dv-tool button:disabled { opacity: 0.35; cursor: default; }
+
+.dv-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px 16px;
+  margin-bottom: 10px;
+}
+
+.dv-field { display: grid; gap: 4px; font-size: 0.86rem; color: var(--muted); font-weight: 600; }
+
+.dv-field select {
+  min-width: 270px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+}
+
+.dv-seg { display: inline-flex; flex-wrap: wrap; gap: 0; }
+.dv-seg .dv-seg-btn { border-radius: 0; margin-left: -1px; }
+.dv-seg .dv-seg-btn:first-child { border-radius: 7px 0 0 7px; margin-left: 0; }
+.dv-seg .dv-seg-btn:last-child { border-radius: 0 7px 7px 0; }
+.dv-tool .dv-seg .dv-seg-btn.is-active,
+.dv-tool .dv-seg .dv-seg-btn.is-active:hover {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+}
+
+.dv-toolbar-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-left: auto; }
+.dv-copy-status { color: #2f6a3a; font-size: 0.86rem; min-width: 1em; }
+
+.dv-dirs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 22px;
+  margin-bottom: 10px;
+}
+.dv-dir { display: flex; align-items: center; gap: 8px; font-weight: 600; font-size: 0.95rem; }
+.dv-dir-slope .dv-dir-label { color: var(--dv-figure); }
+.dv-dir-shadow .dv-dir-label { color: var(--dv-shadow); }
+.dv-tool .dv-dir-slope .dv-seg-btn.is-active,
+.dv-tool .dv-dir-slope .dv-seg-btn.is-active:hover { background: var(--dv-figure); border-color: var(--dv-figure); color: #fff; }
+.dv-tool .dv-dir-shadow .dv-seg-btn.is-active,
+.dv-tool .dv-dir-shadow .dv-seg-btn.is-active:hover { background: var(--dv-shadow); border-color: var(--dv-shadow); color: #fff; }
+.dv-tool .dv-dir-shadow .dv-seg-btn { border-color: var(--dv-shadow); color: #8a4f17; }
+.dv-tool .dv-dir-slope .dv-seg-btn { border-color: var(--dv-figure); color: var(--dv-figure); }
+
+.dv-status {
+  margin: 0 0 10px;
+  padding: 9px 12px;
+  background: var(--dv-soft);
+  border-radius: var(--radius-sm);
+  color: #3c4552;
+  font-size: 0.93rem;
+  line-height: 1.45;
+}
+
+/* Grafik in voller Breite (gut lesbar), darunter Interpretation und Werte */
+.dv-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.dv-tool [hidden] { display: none !important; }
+
+.dv-graph { min-width: 0; }
+.dv-graph-top { display: flex; justify-content: flex-end; margin-bottom: 8px; min-height: 0; }
+.dv-graph canvas { aspect-ratio: 900 / 560; touch-action: none; cursor: crosshair; }
+
+.dv-controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px 18px;
+  margin: 12px 0 4px;
+}
+.dv-move-group { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.dv-tool .dv-move { min-width: 74px; background: var(--primary); color: #fff; }
+.dv-tool .dv-move:hover:not(:disabled),
+.dv-tool .dv-move:focus-visible:not(:disabled) { background: var(--primary-dark); color: #fff; }
+.dv-tool .dv-move.is-shadow { background: var(--dv-shadow); border-color: var(--dv-shadow); }
+.dv-tool .dv-move.is-shadow:hover:not(:disabled) { background: #a5611f; border-color: #a5611f; }
+
+.dv-legend { margin: 4px 0 0; text-align: center; color: var(--muted); font-size: 0.84rem; }
+
+.dv-panel {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 10px;
+  font-size: 0.97rem;
+  line-height: 1.5;
+}
+.dv-fn-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; }
+
+/* Rechenleiste: Position | Wert; bei Ableitungen zwei Werte → Linien → Differenzenquotient */
+.dv-calc {
+  display: grid;
+  grid-template-columns: minmax(110px, auto) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: #fafbfd;
+}
+.dv-calc-label { font-size: 0.8rem; font-weight: 600; color: var(--muted); margin-bottom: 2px; }
+.dv-calc-pos { padding-right: 14px; border-right: 1px solid var(--line); line-height: 1.6; }
+.dv-calc-main { display: grid; justify-items: center; min-width: 0; max-width: 560px; width: 100%; justify-self: center; }
+.dv-calc-result { text-align: center; font-size: 1.12rem; }
+.dv-calc-result.is-slope .katex { color: #b23a3a; }
+.dv-calc-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; margin-top: 8px; }
+.dv-calc-val { text-align: center; padding: 4px 6px; border-radius: 6px; overflow-x: auto; overflow-y: hidden; }
+.dv-calc-val.is-figure { background: #f1edfd; }
+.dv-calc-val.is-figure .dv-calc-math { color: var(--dv-figure); }
+.dv-calc-val.is-ahead { background: #f1f3f6; }
+.dv-calc-val.is-shadow { background: var(--dv-shadow-bg); }
+.dv-calc-val.is-shadow .dv-calc-math { color: #8a4f17; }
+.dv-calc-cap { font-size: 0.78rem; color: var(--muted); }
+.dv-calc-lines { display: block; width: 100%; height: 22px; }
+.dv-calc-lines line { stroke: #9aa3af; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.dv-calc-dq {
+  text-align: center;
+  padding: 6px 12px;
+  border: 1px solid #c9d0da;
+  border-radius: 8px;
+  background: #fff;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+@media (max-width: 560px) {
+  .dv-calc { grid-template-columns: 1fr; }
+  .dv-calc-pos { border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 8px; }
+  .dv-calc-pair { grid-template-columns: 1fr; }
+  .dv-calc-lines { display: none; }
+  .dv-calc-dq { margin-top: 8px; }
+}
+/* Term nicht schrumpfen lassen (sonst Scrollleiste neben der Erläuterung); die Erläuterung rückt
+   bei Platzmangel in die nächste Zeile. Exponenten brauchen oben etwas Luft. */
+.dv-term { flex: 0 0 auto; max-width: 100%; font-size: 1.15rem; overflow-x: auto; overflow-y: hidden; padding: 6px 4px 4px 0; }
+.dv-fn-head .dv-note { flex: 1 1 280px; }
+.dv-note { margin: 0; color: var(--muted); font-size: 0.86rem; line-height: 1.4; }
+
+.dv-block {
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--dv-figure);
+  border-radius: var(--radius-sm);
+  background: #fafbfd;
+  overflow-x: auto;
+}
+.dv-block.is-shadow { border-left-color: var(--dv-shadow); background: var(--dv-shadow-bg); }
+.dv-block-title { font-weight: 700; margin-bottom: 3px; }
+.dv-block .is-key { font-weight: 600; }
+.dv-block .is-dim { color: var(--muted); }
+.dv-formula { margin: 2px 0 4px; }
+
+.dv-table { width: 100%; border-collapse: collapse; margin-top: 4px; font-size: 0.86rem; }
+.dv-table th { font-weight: 600; text-align: center; padding: 3px; vertical-align: bottom; line-height: 1.25; }
+.dv-table th.is-shadow-head { color: #8a4f17; }
+.dv-table th.is-slope-head { color: var(--dv-figure); text-align: left; }
+.dv-table td { padding: 3px; }
+.dv-tool .dv-cell {
+  width: 100%;
+  padding: 5px 4px;
+  border-color: var(--line);
+  color: var(--dv-ink);
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+.dv-tool .dv-cell.is-active { border: 2px solid var(--dv-figure); background: #f1edfd; }
+
+.dv-interpret {
+  margin-top: 2px;
+  padding: 12px 14px;
+  background: #f7f9f4;
+  border: 1px solid #cfdcc4;
+  border-radius: var(--radius-sm);
+  line-height: 1.55;
+}
+.dv-interpret:empty { display: none; }
+
+@media (max-width: 860px) {
+  .dv-layout { grid-template-columns: 1fr; }
+  .dv-toolbar-actions { margin-left: 0; }
+  .dv-field select { min-width: 0; width: 100%; }
+  .dv-field { width: 100%; }
+}

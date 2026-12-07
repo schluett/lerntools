@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:06.736
+This video explains the second derivative. It describes how the slope of a function changes.
+
+2
+00:00:08.436 --> 00:00:17.772
+We return to the example of marketing and revenue. A company spends x thousand euros on marketing and achieves revenue of f of x thousand euros.
+
+3
+00:00:18.372 --> 00:00:27.460
+The function value gives the revenue for a particular marketing budget. With ten thousand euros of marketing, that is around six hundred and twenty-six thousand euros.
+
+4
+00:00:28.460 --> 00:00:44.693
+The first derivative tells us how strongly revenue grows when we increase the marketing budget slightly. With ten thousand euros it is about six point three two. So one thousand euros more for marketing brings about six point three two thousand euros more revenue here.
+
+5
+00:00:45.693 --> 00:00:51.789
+If we look at this slope for larger x-values, we find that it becomes smaller.
+
+6
+00:00:52.389 --> 00:00:56.029
+This development is linked to the second derivative.
+
+7
+00:00:57.029 --> 00:00:59.485
+We pursue three learning goals.
+
+8
+00:00:59.935 --> 00:01:06.162
+First: explain that the second derivative tells us how the slope changes when x increases slightly.
+
+9
+00:01:06.562 --> 00:01:12.094
+Second: determine the first and the second derivative using the differentiation rules.
+
+10
+00:01:12.494 --> 00:01:17.242
+And third: interpret the sign of the second derivative in the marketing example.
+
+11
+00:01:19.250 --> 00:01:27.713
+To make the slope visible, we let a figure on a skateboard ride along the curve. The skateboard lies exactly on the tangent.
+
+12
+00:01:28.313 --> 00:01:38.371
+The tangent shows how strongly revenue grows when we increase the marketing budget. The steeper the tangent, the steeper the climb for the figure when it rides a little to the right.
+
+13
+00:01:38.971 --> 00:01:44.164
+At ten thousand euros, the slope of the tangent is about six point three two.
+
+14
+00:01:46.170 --> 00:01:50.039
+Let us look at the figure at different positions.
+
+15
+00:01:50.439 --> 00:01:54.981
+At four thousand euros the tangent is steep, the slope is ten.
+
+16
+00:01:55.581 --> 00:01:58.963
+At ten thousand euros it is about six point three two.
+
+17
+00:01:59.563 --> 00:02:02.732
+At twenty-five thousand euros exactly four.
+
+18
+00:02:03.332 --> 00:02:07.768
+And at fifty thousand euros only about two point eight three.
+
+19
+00:02:08.768 --> 00:02:13.361
+The larger the current marketing budget, the flatter the tangent becomes.
+
+20
+00:02:15.360 --> 00:02:24.296
+To explain the second derivative, we look at what happens to the slope when we increase x only slightly. To do this, we add a shadow figure next to the figure.
+
+21
+00:02:24.796 --> 00:02:36.347
+The shadow figure is always a little to the right, that is, at a larger x-value than the original figure. We now compare the slope at the shadow with the slope at the original figure.
+
+22
+00:02:36.947 --> 00:02:45.826
+At x equals ten the slope is six point three two, while at the shadow, five steps further to the right, the slope is only five point one six.
+
+23
+00:02:46.826 --> 00:02:59.693
+We can compare the development of the first derivative in the form of a difference quotient. In the numerator we have the slope at the shadow minus the slope at the figure; we divide by the distance Δx.
+
+24
+00:03:00.693 --> 00:03:12.365
+If we let the distance Δx approach zero, we obtain the second derivative f''(x). It tells us how the slope changes when x increases slightly.
+
+25
+00:03:13.365 --> 00:03:26.491
+In our picture, the second derivative means that the shadow stands only minimally next to the original figure, and we compare their slopes. The slope at the shadow is smaller than at the original figure, so the second derivative is negative.
+
+26
+00:03:28.490 --> 00:03:36.570
+We now calculate the first and the second derivative. First we write the square root as a power with the exponent one half.
+
+27
+00:03:37.070 --> 00:03:51.063
+The constant five hundred disappears when we differentiate, and the factor forty remains. By the power rule, the exponent one half moves to the front, and in the exponent we get one half minus one, that is, minus one half.
+
+28
+00:03:51.563 --> 00:03:59.382
+Forty times one half gives twenty. Written with the square root, we obtain twenty divided by the square root of x.
+
+29
+00:04:00.382 --> 00:04:15.849
+For the second derivative we differentiate once more. Our starting point is the power form of f'(x). Again by the power rule: The exponent minus one half moves to the front, and in the exponent we get minus one half minus one, that is, minus three halves.
+
+30
+00:04:16.349 --> 00:04:28.388
+Twenty times minus one half gives minus ten. Since x to the power of three halves is the same as x times the square root of x, we obtain minus ten divided by x times the square root of x.
+
+31
+00:04:28.988 --> 00:04:37.124
+For every positive budget x, the denominator is positive. With the minus sign in front, the second derivative is therefore negative everywhere.
+
+32
+00:04:39.120 --> 00:04:48.399
+In the example of revenue and marketing budget, we can see that the function grows everywhere, but becomes ever flatter for increasing x-values.
+
+33
+00:04:48.899 --> 00:04:56.782
+In terms of content, we can interpret this as follows: additional marketing budget always increases revenue. That is the first derivative.
+
+34
+00:04:57.282 --> 00:05:08.776
+The second derivative is negative for every positive budget, so each further euro of marketing brings less additional revenue, the higher the budget already is. This is known as diminishing returns.
+
+35
+00:05:10.780 --> 00:05:17.014
+As a second example we consider the function f of x equals three x cubed minus x minus twenty.
+
+36
+00:05:17.614 --> 00:05:30.454
+To determine the first derivative, we use the power rule and the constant factor rule. Three x cubed becomes nine x squared. Minus x becomes minus one, and the constant minus twenty disappears.
+
+37
+00:05:30.954 --> 00:05:40.580
+If we differentiate once more, nine x squared becomes eighteen x. The constant minus one disappears.
+
+38
+00:05:41.580 --> 00:05:57.070
+This time the sign of the second derivative depends on x: For x-values below zero it is negative, and this region is coloured orange. For x-values above zero the second derivative is positive, and here the function is green.
+
+39
+00:05:59.070 --> 00:06:03.702
+We first let the figure and its shadow cross the orange region.
+
+40
+00:06:04.302 --> 00:06:14.415
+In this region the slope becomes smaller, the larger the x-value. So the shadow figure climbs less steeply, or descends more steeply, than the original figure.
+
+41
+00:06:15.815 --> 00:06:25.329
+In the green region it is the other way round: the slopes become larger with increasing x-value. So the shadow figure climbs more steeply than the original figure.
+
+42
+00:06:26.729 --> 00:06:35.317
+The boundary between the orange and the green region is called an inflection point: here the curvature of the function changes.
+
+43
+00:06:37.320 --> 00:06:44.577
+The second derivative is the derivative of the first derivative. It tells us how the slope changes when x increases slightly.
+
+44
+00:06:45.177 --> 00:06:56.053
+If it is negative, the slope becomes smaller. In the marketing example this means: each further increase of one thousand euros brings slightly less additional revenue.
+
+45
+00:06:56.653 --> 00:06:59.381
+If it is positive, the slope becomes larger.
+
+46
+00:07:00.381 --> 00:07:05.889
+You can explore the animations with the figure and the shadow yourself in the animation tool.

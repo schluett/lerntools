@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:13.138
+Dieses Video erklärt partielle Ableitungen erster Ordnung. Sie beschreiben, wie sich eine Funktion in mehreren Veränderlichen ändert, wenn sich nur eine Variable ändert.
+
+2
+00:00:14.638 --> 00:00:26.689
+Wir greifen das Restaurantbeispiel auf. Mit r₁ Köchinnen und Köchen und r₂ Servicekräften kann das Restaurant y von r₁ und r₂ Gäste bewirten.
+
+3
+00:00:27.289 --> 00:00:34.088
+Mit drei Köchinnen und Köchen und acht Servicekräften sind das rund hundertzweiundsechzig Gäste.
+
+4
+00:00:35.088 --> 00:00:43.371
+Wie viele Gäste kommen hinzu, wenn das Restaurant eine weitere Person in der Küche einstellt und die Zahl der Servicekräfte gleich bleibt?
+
+5
+00:00:43.871 --> 00:00:47.222
+Solche Fragen beantworten partielle Ableitungen.
+
+6
+00:00:49.022 --> 00:00:51.295
+Dazu verfolgen wir drei Lernziele.
+
+7
+00:00:51.745 --> 00:00:57.155
+Erstens: erklären, was die partielle Ableitung nach einer Variablen angibt.
+
+8
+00:00:57.555 --> 00:01:02.380
+Zweitens: partielle Ableitungen mit den bekannten Ableitungsregeln bestimmen.
+
+9
+00:01:02.780 --> 00:01:09.714
+Und drittens: partielle Ableitungen an einer Stelle auswerten und im Restaurantbeispiel deuten.
+
+10
+00:01:11.520 --> 00:01:15.618
+Wir halten die Zahl der Servicekräfte bei acht fest.
+
+11
+00:01:16.218 --> 00:01:23.766
+Dann hängt die Gästekapazität nur noch von r₁ ab: Auf der Fläche bewegen wir uns entlang dieser Kurve.
+
+12
+00:01:24.566 --> 00:01:30.518
+Das ist eine Funktion in nur einer Variablen, so wie wir sie aus der Differentialrechnung kennen.
+
+13
+00:01:31.520 --> 00:01:44.246
+Ausgehend von drei Köchinnen und Köchen erhöhen wir r₁ um Δr₁. Wie stark die Gästekapazität dabei je zusätzlicher Person wächst, beschreibt der Differenzenquotient.
+
+14
+00:01:44.846 --> 00:01:50.636
+Bei Δr₁ gleich eins ergibt sich etwa neunzehn Komma sieben sieben.
+
+15
+00:01:51.136 --> 00:02:00.191
+Bei Δr₁ gleich null Komma fünf, rechnerisch also einer halben zusätzlichen Stelle in der Küche, sind es etwa zwanzig Komma sechs zwei.
+
+16
+00:02:00.691 --> 00:02:05.067
+Bei null Komma eins sind es etwa einundzwanzig Komma vier null.
+
+17
+00:02:05.667 --> 00:02:17.564
+Lassen wir Δr₁ gegen null gehen, erhalten wir eine Ableitung: die Steigung der Kurve an der Stelle r₁ gleich drei. Sie beträgt etwa einundzwanzig Komma sechs zwei.
+
+18
+00:02:18.564 --> 00:02:31.229
+Diesen Grenzwert schreiben wir als y mit dem Index r₁, an der Stelle drei und acht. Der Index gibt an, nach welcher Variablen abgeleitet wird.
+
+19
+00:02:32.029 --> 00:02:44.562
+Man spricht von der partiellen Ableitung nach r₁. Partielle Ableitung bedeutet, dass die Funktion noch mindestens eine weitere Variable hat, die wir konstant halten, hier r₂.
+
+20
+00:02:46.570 --> 00:02:57.021
+Wir berechnen die partielle Ableitung nach r₁ mit den Ableitungsregeln. r₂ wird festgehalten, und wir schreiben zunächst die feste Zahl acht wie im Beispiel.
+
+21
+00:02:57.621 --> 00:03:06.886
+Beim Ableiten nach r₁ ist acht hoch null Komma sechs ein konstanter Faktor, der nach der Faktorregel in der Ableitung erhalten bleibt.
+
+22
+00:03:07.486 --> 00:03:22.062
+Abgeleitet wird nur r₁ hoch null Komma vier. Nach der Potenzregel kommt der Exponent null Komma vier nach vorn, und im Exponenten ergibt sich null Komma vier minus eins, also minus null Komma sechs.
+
+23
+00:03:22.662 --> 00:03:32.366
+Alle Faktoren bleiben in der Ableitung erhalten. Die ersten beiden Zahlen lassen sich gut zusammenfassen: dreißig mal null Komma vier ergibt zwölf.
+
+24
+00:03:33.370 --> 00:03:37.760
+Nun kommt ein Gedanke, der besondere Aufmerksamkeit erfordert.
+
+25
+00:03:38.760 --> 00:03:48.348
+Die partielle Ableitung lässt sich auch bestimmen, ohne für r₂ eine Zahl einzusetzen. Wir lassen r₂ als Variable stehen.
+
+26
+00:03:49.348 --> 00:03:56.902
+Beim Ableiten nach r₁ behandeln wir r₂ wie eine feststehende Zahl, so wie eben die acht.
+
+27
+00:03:57.902 --> 00:04:06.099
+r₂ hoch null Komma sechs ist daher ebenfalls Teil des konstanten Faktors und bleibt in der Ableitung erhalten.
+
+28
+00:04:06.899 --> 00:04:20.174
+Das Vorgehen ist dasselbe, wenn wir r₂ als flexible, feststehende Zahl betrachten. Die Schritte sind wie oben, nur dass wir anstelle der acht r₂ schreiben.
+
+29
+00:04:21.174 --> 00:04:28.099
+Zusammengefasst: Was bedeutet dieses Ergebnis? Wir haben y partiell nach r₁ abgeleitet.
+
+30
+00:04:28.899 --> 00:04:35.337
+Wir betrachten also die Änderung der Gästekapazität, wenn wir in der Küche Personal ergänzen.
+
+31
+00:04:36.137 --> 00:04:42.179
+Das Ergebnis zeigt, dass dieser Einfluss sowohl von r₁ als auch von r₂ abhängt.
+
+32
+00:04:42.979 --> 00:04:53.206
+Wie stark eine weitere Küchenkraft die Gästekapazität erhöht, hängt also davon ab, wie viele Personen das Restaurant aktuell in Küche und Service beschäftigt.
+
+33
+00:04:55.210 --> 00:05:05.321
+Konkret können wir die partielle Ableitung für den aktuellen Personalstand des Restaurants auswerten, also für drei Köchinnen und Köche und acht Servicekräfte.
+
+34
+00:05:05.921 --> 00:05:13.388
+Mit dem Taschenrechner bestimmen wir die beiden Potenzen und erhalten etwa einundzwanzig Komma sechs zwei.
+
+35
+00:05:13.988 --> 00:05:25.342
+Im Schaubild steht die Figur bei drei Köchinnen und Köchen und acht Servicekräften. Sie fährt in r₁-Richtung, die Zahl der Servicekräfte bleibt also gleich.
+
+36
+00:05:25.942 --> 00:05:32.134
+Die Steigung der Tangente in dieser Richtung beträgt etwa einundzwanzig Komma sechs zwei.
+
+37
+00:05:33.134 --> 00:05:42.542
+Kommt eine weitere Person in der Küche hinzu und bleibt die Zahl der Servicekräfte gleich, steigt die Gästekapazität um den berechneten Wert.
+
+38
+00:05:44.540 --> 00:05:57.366
+Als Nächstes analysieren wir, wie ein Hinzufügen von Servicekräften die Gästekapazität beeinflussen würde. Dazu halten wir nun die Zahl der Küchenkräfte bei r₁ gleich drei konstant.
+
+39
+00:05:58.166 --> 00:06:04.027
+Diese Betrachtung bedeutet: Wir leiten die Funktion partiell nach r₂ ab.
+
+40
+00:06:05.027 --> 00:06:13.027
+Rechnerisch bedeutet die partielle Ableitung nach r₂, dass nur r₂ die Variable ist, nach der wir ableiten.
+
+41
+00:06:13.627 --> 00:06:25.812
+r₁ wird konstant gehalten, ist beim Ableiten also eine feste Zahl. Dreißig mal r₁ hoch null Komma vier ist damit ein konstanter Faktor, der in der Ableitung erhalten bleibt.
+
+42
+00:06:26.812 --> 00:06:36.202
+Nach der Potenzregel kommt null Komma sechs nach vorn, und im Exponenten ergibt sich null Komma sechs minus eins, also minus null Komma vier.
+
+43
+00:06:36.802 --> 00:06:40.319
+Dreißig mal null Komma sechs ergibt achtzehn.
+
+44
+00:06:42.320 --> 00:06:48.912
+Auch diese partielle Ableitung werten wir bei drei Köchinnen und Köchen und acht Servicekräften aus.
+
+45
+00:06:49.512 --> 00:06:54.452
+Mit dem Taschenrechner erhalten wir etwa zwölf Komma eins sechs.
+
+46
+00:06:57.052 --> 00:07:03.459
+Die Steigung der Tangente in dieser Richtung beträgt etwa zwölf Komma eins sechs.
+
+47
+00:07:04.459 --> 00:07:12.963
+Kommt eine weitere Servicekraft hinzu und bleibt die Küche unverändert, steigt die Gästekapazität um den berechneten Wert.
+
+48
+00:07:14.970 --> 00:07:19.796
+Bei partiellen Ableitungen gelten alle Ableitungsregeln unverändert.
+
+49
+00:07:20.596 --> 00:07:28.732
+Zu beachten ist, dass alle Variablen, nach denen gerade nicht abgeleitet wird, wie feststehende Zahlen behandelt werden.
+
+50
+00:07:29.732 --> 00:07:42.964
+Konkret zeigt sich im Beispiel, ausgehend vom aktuellen Personalstand im Restaurant, dass das Hinzufügen einer Küchenkraft die Gästekapazität deutlich stärker erhöht als das einer Servicekraft.
+
+51
+00:07:43.764 --> 00:07:49.287
+Bei einem anderen Personalstand ergeben sich allerdings andere Werte für diese Effekte.
+
+52
+00:07:50.087 --> 00:07:55.277
+Im Animationstool können Sie dies durch die Steuerung der Figur nachvollziehen.

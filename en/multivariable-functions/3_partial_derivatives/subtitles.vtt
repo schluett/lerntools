@@ -1,0 +1,209 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:08.934
+This video explains first-order partial derivatives. They describe how a function of several variables changes when only one variable changes.
+
+2
+00:00:10.434 --> 00:00:19.856
+We return to the restaurant example. With r₁ cooks and r₂ service workers, the restaurant can serve y of r₁ and r₂ guests.
+
+3
+00:00:20.456 --> 00:00:26.332
+So three cooks and eight service workers can serve around one hundred and sixty-two guests.
+
+4
+00:00:27.332 --> 00:00:35.382
+How many more guests can it serve if the restaurant hires one more person for the kitchen and the number of service workers stays the same?
+
+5
+00:00:35.882 --> 00:00:38.944
+Partial derivatives answer questions like this.
+
+6
+00:00:40.744 --> 00:00:43.027
+We pursue three learning objectives.
+
+7
+00:00:43.477 --> 00:00:47.817
+First: explain what the partial derivative with respect to a variable tells us.
+
+8
+00:00:48.217 --> 00:00:52.981
+Second: determine partial derivatives using the familiar differentiation rules.
+
+9
+00:00:53.381 --> 00:00:59.167
+And third: evaluate partial derivatives at a point and interpret them in the restaurant example.
+
+10
+00:01:00.970 --> 00:01:05.486
+We hold the number of service workers fixed at eight.
+
+11
+00:01:06.086 --> 00:01:12.655
+Then the guest capacity depends only on r₁: on the surface, we move along this curve.
+
+12
+00:01:13.455 --> 00:01:18.586
+This is a function of just one variable, as we know it from differential calculus.
+
+13
+00:01:19.590 --> 00:01:31.369
+Starting from three cooks, we increase r₁ by Δr₁. How strongly the guest capacity grows per additional person is described by the difference quotient.
+
+14
+00:01:31.969 --> 00:01:37.731
+For Δr₁ equals one, we get about nineteen point seven seven.
+
+15
+00:01:38.231 --> 00:01:46.680
+For Δr₁ equals zero point five, which mathematically means half an additional position in the kitchen, it is about twenty point six two.
+
+16
+00:01:47.180 --> 00:01:51.919
+For zero point one, it is about twenty-one point four zero.
+
+17
+00:01:52.519 --> 00:02:04.517
+If we let Δr₁ approach zero, we obtain a derivative: the slope of the curve at r₁ equals three. It is about twenty-one point six two.
+
+18
+00:02:05.517 --> 00:02:16.743
+We write this limit as y with the subscript r₁, at the point three and eight. The subscript indicates the variable with respect to which we differentiate.
+
+19
+00:02:17.543 --> 00:02:29.186
+We call it the partial derivative with respect to r₁. Partial derivative means that the function has at least one further variable that we hold constant, here r₂.
+
+20
+00:02:31.190 --> 00:02:43.144
+We calculate the partial derivative with respect to r₁ using the differentiation rules. r₂ is held fixed, and to begin with we write the fixed number eight as in the example.
+
+21
+00:02:43.744 --> 00:02:53.819
+When we differentiate with respect to r₁, eight to the power of zero point six is a constant factor that remains in the derivative by the constant factor rule.
+
+22
+00:02:54.419 --> 00:03:08.672
+Only r₁ to the power of zero point four is differentiated. By the power rule, the exponent zero point four moves to the front, and in the exponent we get zero point four minus one, that is, minus zero point six.
+
+23
+00:03:09.272 --> 00:03:17.860
+All factors remain in the derivative. The first two numbers can be combined: thirty times zero point four gives twelve.
+
+24
+00:03:18.860 --> 00:03:22.341
+Now comes an idea that deserves particular attention.
+
+25
+00:03:23.341 --> 00:03:31.275
+We can also determine the partial derivative without substituting a number for r₂. We leave r₂ as a variable.
+
+26
+00:03:32.275 --> 00:03:40.706
+When we differentiate with respect to r₁, we treat r₂ like a fixed number, just as we did with the eight.
+
+27
+00:03:41.706 --> 00:03:48.519
+So r₂ to the power of zero point six is also part of the constant factor and remains in the derivative.
+
+28
+00:03:49.319 --> 00:03:59.694
+The procedure is the same if we regard r₂ as a flexible, fixed number. The steps are as above, except that we write r₂ instead of the eight.
+
+29
+00:04:00.694 --> 00:04:07.264
+In summary: what does this result mean? We have differentiated y partially with respect to r₁.
+
+30
+00:04:08.064 --> 00:04:13.329
+So we are looking at the change in guest capacity when we add staff in the kitchen.
+
+31
+00:04:14.129 --> 00:04:18.372
+The result shows that this effect depends on both r₁ and r₂.
+
+32
+00:04:19.172 --> 00:04:27.537
+So how much one more kitchen worker increases the guest capacity depends on how many people the restaurant currently employs in the kitchen and in service.
+
+33
+00:04:29.540 --> 00:04:37.094
+Specifically, we can evaluate the partial derivative for the restaurant's current staffing, that is, for three cooks and eight service workers.
+
+34
+00:04:37.694 --> 00:04:43.290
+With a calculator we determine the two powers and obtain about twenty-one point six two.
+
+35
+00:04:43.890 --> 00:04:53.671
+In the diagram, the figure stands at three cooks and eight service workers. It rides in the r₁ direction, so the number of service workers stays the same.
+
+36
+00:04:54.271 --> 00:04:59.142
+The slope of the tangent in this direction is about twenty-one point six two.
+
+37
+00:05:00.142 --> 00:05:08.904
+If one more person joins the kitchen and the number of service workers stays the same, the guest capacity rises by the calculated value.
+
+38
+00:05:10.910 --> 00:05:21.560
+Next, we analyse how adding service workers would affect the guest capacity. To do this, we now hold the number of kitchen workers constant at r₁ equals three.
+
+39
+00:05:22.360 --> 00:05:26.760
+This means: we differentiate the function partially with respect to r₂.
+
+40
+00:05:27.760 --> 00:05:35.626
+In terms of calculation, the partial derivative with respect to r₂ means that only r₂ is the variable with respect to which we differentiate.
+
+41
+00:05:36.226 --> 00:05:48.644
+r₁ is held constant, so it is a fixed number when we differentiate. Thirty times r₁ to the power of zero point four is therefore a constant factor that remains in the derivative.
+
+42
+00:05:49.644 --> 00:05:58.967
+By the power rule, zero point six moves to the front, and in the exponent we get zero point six minus one, that is, minus zero point four.
+
+43
+00:05:59.567 --> 00:06:02.403
+Thirty times zero point six gives eighteen.
+
+44
+00:06:04.410 --> 00:06:09.500
+We also evaluate this partial derivative at three cooks and eight service workers.
+
+45
+00:06:10.100 --> 00:06:14.369
+With a calculator we obtain about twelve point one six.
+
+46
+00:06:16.969 --> 00:06:21.972
+The slope of the tangent in this direction is about twelve point one six.
+
+47
+00:06:22.972 --> 00:06:30.369
+If one more service worker joins and the kitchen stays unchanged, the guest capacity rises by the calculated value.
+
+48
+00:06:32.380 --> 00:06:36.594
+For partial derivatives, all differentiation rules apply unchanged.
+
+49
+00:06:37.394 --> 00:06:43.540
+Note that all variables with respect to which we are not currently differentiating are treated like fixed numbers.
+
+50
+00:06:44.540 --> 00:06:55.064
+Specifically, the example shows that, starting from the restaurant's current staffing, adding a kitchen worker increases the guest capacity considerably more than adding a service worker.
+
+51
+00:06:55.864 --> 00:07:00.842
+With different staffing, however, these effects take different values.
+
+52
+00:07:01.642 --> 00:07:05.840
+You can explore this in the animation tool by controlling the figure.

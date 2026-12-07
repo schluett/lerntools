@@ -1,0 +1,185 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:08.067
+Dieses Video erklärt die zweite Ableitung. Sie beschreibt, wie sich die Steigung einer Funktion verändert.
+
+2
+00:00:09.767 --> 00:00:22.124
+Wir greifen das Beispiel zu Marketing und Umsatz auf. Ein Unternehmen gibt x tausend Euro für Marketing aus und erzielt damit einen Umsatz von f von x tausend Euro.
+
+3
+00:00:22.724 --> 00:00:34.487
+Der Funktionswert liefert den Umsatz für einen bestimmten Marketingaufwand. Bei zehntausend Euro Marketing sind das rund sechshundertsechsundzwanzig tausend Euro.
+
+4
+00:00:35.487 --> 00:00:54.721
+Die erste Ableitung gibt an, wie stark der Umsatz wächst, wenn wir den Marketingaufwand geringfügig steigern. Bei zehntausend Euro beträgt sie ungefähr sechs Komma drei zwei. Tausend Euro mehr für Marketing bringen hier also etwa sechs Komma drei zwei tausend Euro mehr Umsatz.
+
+5
+00:00:55.721 --> 00:01:01.762
+Betrachten wir diese Steigung für größere x-Werte, stellen wir fest, dass sie kleiner wird.
+
+6
+00:01:02.362 --> 00:01:05.819
+Diese Entwicklung hängt mit der zweiten Ableitung zusammen.
+
+7
+00:01:06.819 --> 00:01:09.444
+Dazu verfolgen wir drei Lernziele.
+
+8
+00:01:09.894 --> 00:01:17.310
+Erstens: erklären, dass die zweite Ableitung angibt, wie sich die Steigung ändert, wenn x geringfügig steigt.
+
+9
+00:01:17.710 --> 00:01:22.393
+Zweitens: die erste und die zweite Ableitung mit den Ableitungsregeln bestimmen.
+
+10
+00:01:22.793 --> 00:01:29.076
+Und drittens: das Vorzeichen der zweiten Ableitung im Marketingbeispiel deuten.
+
+11
+00:01:31.080 --> 00:01:41.763
+Um die Steigung sichtbar zu machen, lassen wir eine Figur auf einem Skateboard über die Kurve fahren. Das Skateboard liegt dabei genau auf der Tangente.
+
+12
+00:01:42.363 --> 00:01:55.353
+Die Tangente zeigt, wie stark der Umsatz wächst, wenn wir den Marketingaufwand steigern. Je steiler die Tangente, desto steiler geht es für die Figur bergauf, wenn sie ein Stück nach rechts fährt.
+
+13
+00:01:55.953 --> 00:02:02.622
+Bei zehntausend Euro beträgt die Steigung der Tangente etwa sechs Komma drei zwei.
+
+14
+00:02:04.630 --> 00:02:08.279
+Betrachten wir die Figur an verschiedenen Positionen.
+
+15
+00:02:08.679 --> 00:02:14.571
+Bei viertausend Euro ist die Tangente steil, die Steigung beträgt zehn.
+
+16
+00:02:15.171 --> 00:02:18.922
+Bei zehntausend Euro sind es etwa sechs Komma drei zwei.
+
+17
+00:02:19.522 --> 00:02:23.424
+Bei fünfundzwanzig tausend Euro genau vier.
+
+18
+00:02:24.024 --> 00:02:29.014
+Und bei fünfzig tausend Euro nur noch etwa zwei Komma acht drei.
+
+19
+00:02:30.014 --> 00:02:35.365
+Je größer der aktuelle Marketingaufwand, desto flacher wird die Tangente.
+
+20
+00:02:37.370 --> 00:02:49.304
+Um die zweite Ableitung zu erklären, betrachten wir, was mit der Steigung geschieht, wenn wir x nur geringfügig erhöhen. Dazu ergänzen wir eine Schattenfigur neben der Figur.
+
+21
+00:02:49.804 --> 00:03:02.203
+Die Schattenfigur befindet sich immer etwas rechts, also bei einem größeren x-Wert als die Originalfigur. Wir vergleichen nun die Steigung beim Schatten und bei der Originalfigur.
+
+22
+00:03:02.803 --> 00:03:13.652
+Bei x gleich zehn ist die Steigung sechs Komma drei zwei, beim Schatten fünf Schritte weiter rechts beträgt die Steigung nur fünf Komma eins sechs.
+
+23
+00:03:14.652 --> 00:03:29.352
+Die Entwicklung der ersten Ableitung können wir in Form eines Differenzenquotienten vergleichen. Im Zähler ist hier die Steigung beim Schatten minus die Steigung bei der Figur; geteilt wird durch den Abstand Δx.
+
+24
+00:03:30.352 --> 00:03:42.943
+Lassen wir den Abstand Δx gegen null gehen, erhalten wir die zweite Ableitung f''(x). Sie gibt an, wie sich die Steigung ändert, wenn x geringfügig steigt.
+
+25
+00:03:43.943 --> 00:04:02.640
+In unserer Darstellung bedeutet die zweite Ableitung, dass der Schatten nur minimal neben der Originalfigur steht, und wir deren Steigungen vergleichen. Die Steigung beim Schatten ist geringer als bei der Originalfigur, entsprechend ist die zweite Ableitung negativ.
+
+26
+00:04:04.640 --> 00:04:13.396
+Wir berechnen nun die erste und die zweite Ableitung. Zuerst schreiben wir die Wurzel als Potenz mit dem Exponenten ein halb.
+
+27
+00:04:13.896 --> 00:04:31.410
+Die Konstante fünfhundert fällt beim Ableiten weg, der Faktor vierzig bleibt erhalten. Nach der Potenzregel kommt der Exponent ein halb nach vorn, und im Exponenten ergibt sich ein halb minus eins, also minus ein halb.
+
+28
+00:04:31.910 --> 00:04:39.736
+Vierzig mal ein halb ergibt zwanzig. Mit der Wurzel geschrieben erhalten wir zwanzig geteilt durch die Wurzel aus x.
+
+29
+00:04:40.736 --> 00:04:59.767
+Für die zweite Ableitung leiten wir noch einmal ab. Ausgangspunkt hierfür ist die Potenzschreibweise für f'(x). Wieder nach der Potenzregel: Der Exponent minus ein halb kommt nach vorn, und im Exponenten ergibt sich minus ein halb minus eins, also minus drei halbe.
+
+30
+00:05:00.267 --> 00:05:12.653
+Zwanzig mal minus ein halb ergibt minus zehn. Da x hoch drei halbe dasselbe ist wie x mal Wurzel x, erhalten wir minus zehn geteilt durch x mal Wurzel x.
+
+31
+00:05:13.253 --> 00:05:22.772
+Für jedes positive Budget x ist der Nenner positiv. Mit dem Minuszeichen davor ist die zweite Ableitung damit überall negativ.
+
+32
+00:05:24.770 --> 00:05:33.679
+Im Beispiel von Umsatz und Marketingaufwand erkennen wir, dass die Funktion überall wächst, für zunehmende x-Werte aber immer flacher.
+
+33
+00:05:34.179 --> 00:05:43.662
+Inhaltlich können wir interpretieren, dass zusätzliches Marketingbudget auf jeden Fall den Umsatz steigert. Das ist die erste Ableitung.
+
+34
+00:05:44.162 --> 00:05:59.945
+Die zweite Ableitung ist für jedes positive Budget negativ, somit bringt jeder weitere Euro Marketing umso weniger zusätzlichen Umsatz, je höher das Budget bereits ist. Man bezeichnet dies als abnehmende Grenzerträge.
+
+35
+00:06:01.950 --> 00:06:09.886
+Als zweites Beispiel betrachten wir die Funktion f von x gleich drei x hoch drei minus x minus zwanzig.
+
+36
+00:06:10.486 --> 00:06:24.984
+Um die erste Ableitung zu bestimmen, nutzen wir Potenz- und Faktorregel. Aus drei x hoch drei wird neun x Quadrat. Aus minus x wird minus eins, und die Konstante minus zwanzig fällt weg.
+
+37
+00:06:25.484 --> 00:06:33.919
+Leiten wir noch einmal ab, wird aus neun x Quadrat achtzehn x. Die Konstante minus eins fällt weg.
+
+38
+00:06:34.919 --> 00:06:52.065
+Diesmal hängt das Vorzeichen der zweiten Ableitung von x ab: Für x-Werte unter null ist sie negativ, dieser Bereich ist orange eingefärbt. Für x-Werte über null ist die zweite Ableitung positiv, hier ist die Funktion grün.
+
+39
+00:06:54.070 --> 00:06:59.215
+Wir lassen die Figur mit ihrem Schatten zunächst den orangenen Bereich durchqueren.
+
+40
+00:06:59.815 --> 00:07:11.157
+In diesem Bereich wird die Steigung geringer, je größer der x-Wert. Die Schattenfigur steigt also weniger steil auf, oder steigt stärker ab, als die Originalfigur.
+
+41
+00:07:12.557 --> 00:07:24.274
+Im grünen Bereich ist es umgekehrt, die Steigungen werden mit zunehmendem x-Wert größer. Die Schattenfigur steigt also steiler auf als die Originalfigur.
+
+42
+00:07:25.674 --> 00:07:32.775
+Die Grenze zwischen dem orangenen und dem grünen Bereich nennt man Wendepunkt: Hier wechselt die Krümmung der Funktion.
+
+43
+00:07:34.780 --> 00:07:44.339
+Die zweite Ableitung ist die Ableitung der ersten Ableitung. Sie gibt an, wie sich die Steigung ändert, wenn x geringfügig steigt.
+
+44
+00:07:44.939 --> 00:07:55.990
+Ist sie negativ, wird die Steigung kleiner. Im Marketingbeispiel bedeutet das: Jede weitere Erhöhung um tausend Euro bringt etwas weniger zusätzlichen Umsatz.
+
+45
+00:07:56.590 --> 00:07:59.968
+Ist sie positiv, wird die Steigung größer.
+
+46
+00:08:00.968 --> 00:08:08.118
+Die hier gezeigten Animationen mit Figur und Schatten können Sie im Animationstool selbst nachvollziehen.

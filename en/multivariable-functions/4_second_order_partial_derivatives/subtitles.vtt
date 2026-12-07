@@ -1,0 +1,277 @@
+WEBVTT
+
+1
+00:00:00.700 --> 00:00:09.472
+This video explains second-order partial derivatives. They describe how the slope of a function of several variables changes when the position changes.
+
+2
+00:00:10.972 --> 00:00:19.619
+We stay with the restaurant example. The current staffing is r₁ equals three workers in the kitchen and r₂ equals eight service workers.
+
+3
+00:00:20.219 --> 00:00:28.943
+From the previous video, we know the first-order partial derivatives. y r₁ describes the effect of increasing r₁ on the function value
+
+4
+00:00:29.743 --> 00:00:35.654
+and y r₂ gives the effect of increasing r₂ on the function value.
+
+5
+00:00:36.654 --> 00:00:39.499
+How do these slopes depend on the current staffing?
+
+6
+00:00:39.999 --> 00:00:43.288
+Second-order partial derivatives answer this question.
+
+7
+00:00:45.088 --> 00:00:47.432
+This video has three learning objectives.
+
+8
+00:00:47.882 --> 00:00:53.309
+First: explain what second-order partial derivatives tell us and how to write them.
+
+9
+00:00:53.709 --> 00:00:57.463
+Second: determine them using the familiar differentiation rules.
+
+10
+00:00:57.863 --> 00:01:02.164
+And third: interpret them by their sign in the restaurant example.
+
+11
+00:01:03.970 --> 00:01:09.971
+The partial derivative y r₁ is itself a function of r₁ and r₂.
+
+12
+00:01:10.571 --> 00:01:17.635
+So we can differentiate it partially once more, either with respect to r₁ or with respect to r₂.
+
+13
+00:01:18.235 --> 00:01:24.621
+For this, we write two subscripts: y r₁r₁ and y r₁r₂.
+
+14
+00:01:25.221 --> 00:01:34.271
+The first subscript shows the variable we differentiated with respect to first. The second subscript shows the variable we then differentiate with respect to.
+
+15
+00:01:35.271 --> 00:01:45.951
+In the same way, y r₂ gives the derivatives y r₂r₁ and y r₂r₂. So there are four second-order partial derivatives in total.
+
+16
+00:01:46.951 --> 00:01:56.708
+A second-order partial derivative describes how the slope in the direction of the first subscript changes when the variable of the second subscript increases.
+
+17
+00:01:58.710 --> 00:02:04.761
+We start with y r₁ and differentiate once more with respect to r₁.
+
+18
+00:02:05.361 --> 00:02:11.961
+Here, r₂ to the power of zero point six is a constant factor and remains in the derivative.
+
+19
+00:02:12.561 --> 00:02:17.564
+By the power rule, the exponent minus zero point six comes to the front.
+
+20
+00:02:18.064 --> 00:02:24.574
+In the exponent, we get minus zero point six minus one, that is, minus one point six.
+
+21
+00:02:25.074 --> 00:02:29.473
+Twelve times minus zero point six gives minus seven point two.
+
+22
+00:02:29.973 --> 00:02:35.253
+For all positive values of r₁ and r₂, this result is negative.
+
+23
+00:02:36.253 --> 00:02:42.278
+We evaluate this derivative at the current staffing, that is, at three and eight.
+
+24
+00:02:42.778 --> 00:02:46.579
+With a calculator, we get about minus four point three two.
+
+25
+00:02:48.379 --> 00:02:59.321
+In the diagram, the figure looks in the r₁ direction. The red tangent shows the slope in this direction, that is, the effect of more kitchen workers. This slope is twenty-one point six two.
+
+26
+00:03:00.121 --> 00:03:10.376
+We now compare this slope with a changed starting position, again with eight service workers, but with slightly more workers in the kitchen, namely four instead of three.
+
+27
+00:03:10.976 --> 00:03:22.026
+The shadow shows the slope in the r₁ direction at the changed starting position. So the shadow also looks in the r₁ direction. Here the slope is eighteen point one nine.
+
+28
+00:03:23.026 --> 00:03:39.826
+The negative derivative y r₁r₁ means that the derivative y r₁ becomes smaller when we increase the starting position in the r₁ direction. This is exactly what we see here: for the shadow, the slope is smaller than for the original figure.
+
+29
+00:03:40.826 --> 00:03:49.059
+In practical terms: the more workers are already in the kitchen, the smaller the effect of additional kitchen workers on the guest capacity.
+
+30
+00:03:49.859 --> 00:03:54.525
+As in the video on the second derivative, this is known as diminishing returns.
+
+31
+00:03:56.530 --> 00:04:04.317
+Now we differentiate y r₁ with respect to r₂. This is also called a mixed derivative.
+
+32
+00:04:04.917 --> 00:04:17.884
+Careful: we differentiate with respect to r₂, which means that here we treat r₁ as a constant value. Therefore, twelve times r₁ to the power of minus zero point six is a constant factor that remains in the derivative.
+
+33
+00:04:18.684 --> 00:04:22.160
+By the power rule, zero point six comes to the front.
+
+34
+00:04:22.660 --> 00:04:28.710
+In the exponent, we get zero point six minus one, that is, minus zero point four.
+
+35
+00:04:29.210 --> 00:04:32.894
+Twelve times zero point six gives seven point two.
+
+36
+00:04:33.394 --> 00:04:38.855
+For all positive values of r₁ and r₂, this result is greater than zero.
+
+37
+00:04:39.855 --> 00:04:44.660
+At the current staffing, a calculator gives about one point six two.
+
+38
+00:04:46.460 --> 00:04:55.535
+In the diagram, the figure again looks in the r₁ direction. Its slope of twenty-one point six two shows the effect of more kitchen workers.
+
+39
+00:04:56.335 --> 00:05:04.468
+This time, we change the starting position in the r₂ direction: still three workers in the kitchen, but nine instead of eight service workers.
+
+40
+00:05:05.068 --> 00:05:10.618
+The shadow again looks in the r₁ direction. Here the slope is twenty-three point two zero.
+
+41
+00:05:11.618 --> 00:05:25.382
+The positive derivative y r₁r₂ means that the derivative y r₁ becomes larger when we increase the starting position in the r₂ direction. Accordingly, the slope for the shadow is larger than for the original figure.
+
+42
+00:05:26.382 --> 00:05:35.119
+In practical terms: the more service workers are already working, the greater the effect of additional kitchen workers on the guest capacity.
+
+43
+00:05:37.120 --> 00:05:52.384
+Next, we look at the effect of more service workers, that is, the derivative y r₂. We differentiate it once more with respect to r₂. Here, eighteen times r₁ to the power of zero point four is a constant factor.
+
+44
+00:05:52.984 --> 00:05:57.213
+By the power rule, minus zero point four comes to the front.
+
+45
+00:05:57.713 --> 00:06:00.756
+The exponent then becomes minus one point four.
+
+46
+00:06:01.256 --> 00:06:05.705
+Eighteen times minus zero point four gives minus seven point two.
+
+47
+00:06:06.205 --> 00:06:11.607
+This result is negative for all positive values of r₁ and r₂.
+
+48
+00:06:12.607 --> 00:06:16.948
+At the current staffing, we get about minus zero point six one.
+
+49
+00:06:18.749 --> 00:06:27.360
+The figure now looks in the r₂ direction. Its slope of twelve point one six shows the effect of more service workers.
+
+50
+00:06:28.160 --> 00:06:45.649
+To explain y r₂r₂, the shadow stands away from the figure in the r₂ direction, that is, again at three kitchen workers, but at nine instead of eight service workers. Its slope in the r₂ direction is eleven point six zero.
+
+51
+00:06:46.649 --> 00:06:52.571
+In line with the negative derivative y r₂r₂, the slope for the shadow is smaller.
+
+52
+00:06:53.571 --> 00:06:59.373
+So the more service workers are already working, the smaller the effect of additional service workers.
+
+53
+00:07:01.370 --> 00:07:11.705
+It remains to differentiate y r₂ with respect to r₁. Now eighteen times r₂ to the power of minus zero point four is the constant factor.
+
+54
+00:07:12.305 --> 00:07:15.672
+By the power rule, zero point four comes to the front.
+
+55
+00:07:16.172 --> 00:07:22.359
+In the exponent, we get zero point four minus one, that is, minus zero point six.
+
+56
+00:07:22.859 --> 00:07:27.212
+Eighteen times zero point four gives seven point two.
+
+57
+00:07:28.212 --> 00:07:35.529
+The result matches y r₁r₂ and is also greater than zero for all positive values of r₁ and r₂.
+
+58
+00:07:36.529 --> 00:07:43.073
+For the functions in this course, this always holds: for mixed derivatives, the order does not matter.
+
+59
+00:07:44.873 --> 00:07:51.284
+Even though the two mixed derivatives always give the same result, the interpretation depends on the order.
+
+60
+00:07:52.284 --> 00:08:02.458
+To interpret y r₂r₁, the figure looks in the r₂ direction. Its slope of twelve point one six shows the effect of more service workers.
+
+61
+00:08:03.258 --> 00:08:18.594
+To explain y r₂r₁, the shadow stands away from the figure in the r₁ direction, that is, at four instead of three kitchen workers and still eight service workers. There, the slope in the r₂ direction is thirteen point six four.
+
+62
+00:08:19.594 --> 00:08:26.293
+In line with the positive derivative y r₂r₁, the slope for the shadow is larger.
+
+63
+00:08:27.293 --> 00:08:33.690
+So the more workers are already in the kitchen, the greater the effect of additional service workers.
+
+64
+00:08:35.690 --> 00:08:44.824
+Second-order partial derivatives arise when we differentiate a first-order partial derivative partially once more. The familiar differentiation rules apply.
+
+65
+00:08:45.624 --> 00:08:52.399
+They describe how the slope in the direction of the first subscript changes when the variable of the second subscript increases.
+
+66
+00:08:53.399 --> 00:09:04.182
+In the restaurant, the derivatives with equal subscripts are negative: an additional worker increases the capacity less, the more workers are already deployed in that area.
+
+67
+00:09:04.982 --> 00:09:12.539
+The mixed derivatives are positive: more staff in one area increases the effect of an additional person in the other area.
+
+68
+00:09:13.339 --> 00:09:19.110
+In the restaurant model, these signs hold for every staffing level, whereas the values change.
+
+69
+00:09:19.910 --> 00:09:25.246
+In the animation tool, you can move the figure and the shadow yourself and compare the slopes.
